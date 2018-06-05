@@ -1,2 +1,19 @@
-首先git pull origin master拉到本地库，然后用git reset --hard [commit]回退本地版本。
-然后用 git push -f 强制远程库回退。
+场景描述：管理者发现错误地合并merge一个pr到主分支，需要回退版本
+
+*面向仓库管理者*
+
+1. 将远程仓库origin同步到本地master
+
+    `git pull origin master`
+
+2. 查看当前分支的版本历史
+    
+    `git log`
+
+3. 回退本地master版本
+
+    `git reset --hard [commit]`
+
+4. 强制远程库回退
+
+    `git push -f`
